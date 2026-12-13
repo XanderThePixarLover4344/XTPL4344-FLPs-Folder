@@ -12,7 +12,7 @@ Because these `.flp` files include bundled samples and exceed GitHub's 25 MB web
 | Song Title | Original Mod / Composer | Plugins / Packs Used | Status |
 | :--- | :--- | :--- | :--- |
 | *Happy 2.5 Recreation* | *SNS 2.5 Update (The_Mayz)* | *FL Studio Stock Plugins, KSHMR Samples, FL Studio FPC Kick 5 and Basic 808 HiHat* | *Uploaded* |
-| *Unhappy 2.5 Recreation* | *SNS 2.5 Update (The_Mayz)* | *FL Studio Stock Plugins / Soundfonts* | *Planned* |
+| *Unhappy 2.5 Recreation* | *SNS 2.5 Update (The_Mayz)* | *FL Studio Stock Plugins and Samples* | *Uploaded* |
 
 ## 🎹 How to Open Without Missing Samples
 1. Download the `.zip` archive for the song from the **[Releases](../../releases)** tab.
